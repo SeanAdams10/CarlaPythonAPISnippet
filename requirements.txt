@@ -1,0 +1,22 @@
+# Core dependencies
+requests>=2.32.5
+types-requests>=2.32.4.20250809
+
+# Development and testing dependencies
+pytest>=8.4.1
+colorama>=0.4.6
+packaging>=25.0
+pluggy>=1.6.0
+iniconfig>=2.1.0
+
+# Type checking
+typing>=3.10.0.0
+
+# Syntax highlighting (optional)
+pygments>=2.19.2
+
+# Network dependencies (auto-installed with requests)
+certifi>=2025.8.3
+charset-normalizer>=3.4.3
+idna>=3.10
+urllib3>=2.5.0
