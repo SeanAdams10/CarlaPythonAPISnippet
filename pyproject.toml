@@ -1,0 +1,25 @@
+[project]
+name = "carlapythonapisnippet"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "colorama>=0.4.6",
+    "iniconfig>=2.1.0",
+    "packaging>=25.0",
+    "pip>=25.2",
+    "pluggy>=1.6.0",
+    "pygments>=2.19.2",
+    "pytest>=8.4.1",
+    "requests>=2.32.5",
+    "types-requests>=2.32.4.20250809",
+    "typing>=3.10.0.0",
+]
+
+[tool.mypy]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["requests.*"]
+ignore_missing_imports = true
